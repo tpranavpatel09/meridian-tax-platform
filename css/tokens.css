@@ -1,0 +1,79 @@
+/* ============================================================
+   MERIDIAN — DESIGN TOKENS
+   Direction: "the ledger" — a CPA's working paper, not a
+   consumer fintech app. Navy + ledger-green + warm paper,
+   IBM Plex for data density, Fraunces for moments of authority.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* --- color: ink & paper --- */
+  --ink:        #182430;
+  --ink-soft:   #56666F;
+  --ink-faint:  #8996A0;
+  --paper:      #EEF0E9;
+  --paper-raised: #F8F9F4;
+  --paper-sunken: #E4E7DD;
+  --rule:       #D3D6C6;
+  --rule-strong:#B9BEA9;
+
+  /* --- color: brand & signal --- */
+  --ledger:      #24594B;
+  --ledger-deep: #163C32;
+  --ledger-tint: #DEEAE4;
+  --amber:       #A6631A;
+  --amber-tint:  #F3E4CC;
+  --blue:        #2E5F7A;
+  --blue-tint:   #DCE7EC;
+  --red:         #9C3B34;
+  --red-tint:    #F1DAD7;
+
+  /* --- type --- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'IBM Plex Sans', -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+
+  /* --- scale --- */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --shadow-card: 0 1px 2px rgba(24,36,48,0.06), 0 1px 0 rgba(24,36,48,0.04);
+  --shadow-pop: 0 8px 24px rgba(24,36,48,0.16), 0 2px 6px rgba(24,36,48,0.08);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; margin: 0; color: var(--ink); }
+a { color: inherit; }
+button { font-family: inherit; }
+::selection { background: var(--ledger-tint); }
+
+/* focus visibility — accessibility floor */
+:focus-visible {
+  outline: 2px solid var(--ledger);
+  outline-offset: 2px;
+}
+
+/* utility */
+.mono { font-family: var(--font-mono); }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.hairline { border: none; border-top: 1px solid var(--rule); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
