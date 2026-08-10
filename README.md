@@ -1,4 +1,4 @@
-# Meridian — AI Tax Platform Prototype
+# Meridian - AI Tax Platform Prototype
 
 A single working prototype covering all 10 case-study challenges as one
 cohesive product, not ten disconnected demos. Vanilla HTML/CSS/JS, no
